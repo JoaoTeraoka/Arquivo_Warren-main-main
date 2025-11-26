@@ -1,0 +1,318 @@
+:root {
+    --bg-color: #0a0a0a;
+    --card-bg: #1a1a1a;
+    --text-main: #e0e0e0;
+    --text-muted: #a0a0a0;
+    --accent-red: #d4d4d4;
+    --accent-gold: #d1b88a;
+    --font-title: 'Raleway', sans-serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-title);
+    color: var(--text-main);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--accent-red);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.site-header {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.9)), url('img/Warren-foto.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 4px solid var(--accent-red);
+    margin-bottom: 3rem;
+}
+
+.header-content h1 {
+    font-size: 3.5rem;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.9);
+}
+
+.subtitle {
+    font-family: var(--font-title);
+    color: var(--accent-gold);
+    font-size: 1.2rem;
+    letter-spacing: 4px;
+    margin-top: 0.5rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.content-section {
+    margin-bottom: 4rem;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.divider {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--accent-red), transparent);
+    margin: 3rem 0;
+}
+
+.bio-content, .museum-layout {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.image-block {
+    flex: 1;
+    text-align: center;
+    min-width: 300px;
+}
+
+.text-block {
+    flex: 1.5;
+    min-width: 300px;
+}
+
+.styled-img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 4px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+    border: 1px solid #333;
+    filter: sepia(30%);
+    transition: filter 0.3s ease;
+}
+
+.styled-img:hover {
+    filter: sepia(0%);
+}
+
+.caption {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-top: 0.5rem;
+    font-style: italic;
+}
+
+.grid-cases {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.case-card {
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    padding: 2rem;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.case-card h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.case-card .icon {
+    font-size: 2rem;
+    display: block;
+    margin-top: 10px;
+    opacity: 0.7;
+}
+
+.case-card:hover {
+    transform: translateY(-5px);
+    background-color: #222;
+    border-color: var(--accent-red);
+    box-shadow: 0 10px 20px rgba(138, 10, 10, 0.2);
+}
+
+.case-card:hover h3 {
+    color: var(--accent-red);
+}
+
+.note {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-top: 2rem;
+    font-style: italic;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #000;
+    border-top: 1px solid #333;
+    color: var(--text-muted);
+    margin-top: 4rem;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .header-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .bio-content, .museum-layout {
+        flex-direction: column;
+    }
+    
+    .image-block {
+        order: -1;
+        margin-bottom: 1rem;
+    }
+}
+
+.case-header {
+    height: 200px;
+    background-color: var(--bg-color);
+    border-bottom: 2px solid var(--accent-red);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.back-nav {
+    margin: 2rem auto;
+    max-width: 1000px;
+    padding: 0 20px;
+}
+
+.btn-back {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: var(--accent-gold);
+    font-family: var(--font-title);
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.btn-back:hover {
+    color: var(--text-main);
+}
+
+.btn-back::before {
+    content: '←';
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+
+.case-dossier {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.file-card {
+    background-color: var(--card-bg);
+    border: 1px solid #333;
+    padding: 1.5rem;
+    border-radius: 4px;
+    position: sticky;
+    top: 20px;
+    border-top: 4px solid var(--accent-red);
+}
+
+.file-data p {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    border-bottom: 1px solid #333;
+    padding-bottom: 0.5rem;
+}
+
+.file-data strong {
+    color: var(--text-main);
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    margin-bottom: 2px;
+}
+
+.status-classified {
+    color: var(--accent-red);
+    font-weight: bold;
+    border: 2px solid var(--accent-red);
+    padding: 5px;
+    text-align: center;
+    display: block;
+    margin-top: 1rem;
+    transform: rotate(-2deg);
+    font-family: 'Courier New', monospace;
+}
+
+.case-narrative h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+    border-bottom: 1px solid #333;
+}
+
+.case-narrative blockquote {
+    border-left: 4px solid var(--accent-gold);
+    padding-left: 1rem;
+    margin: 1.5rem 0;
+    color: var(--text-muted);
+    font-style: italic;
+    background: rgba(255,255,255,0.05);
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    .case-dossier {
+        grid-template-columns: 1fr;
+    }
+    .file-card {
+        position: static;
+        order: -1;
+    }
+}
