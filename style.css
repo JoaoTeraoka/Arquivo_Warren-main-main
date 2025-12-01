@@ -100,7 +100,20 @@ p {
 .image-block {
     flex: 1;
     text-align: center;
+    min-width: 250px;
+    display: inline;
+}
+
+.i-block {
+    flex: 1;
+    text-align: center;
     min-width: 300px;
+}
+
+.museum {
+    flex: 1.5;
+    min-width: 300px;
+    display: inline;
 }
 
 .text-block {
